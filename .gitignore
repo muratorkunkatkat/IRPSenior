@@ -4,4 +4,5 @@ __pycache__
 .venv
 data/data.json
 *.zip
-docs/speech.docx.~lock.*#
+docs/speech.docx
+.~lock.*#
