@@ -276,9 +276,10 @@ def main():
         heading("iii) Solution Representation and Evaluation", 4),
         para("The metaheuristics start from the plan of the greedy algorithm and work on its list of tours. Each tour "
              "is described by its day, truck, car type, the dealers it visits and the number of cars dropped at each "
-             "dealer. Every new plan is evaluated with the objective function of the mathematical model, and the "
-             "dealer storage capacity is handled with a penalty of 15,000 per extra car per day. The overall "
-             "solution framework is shown in Figure 5.1."),
+             "dealer. Every new plan is evaluated with the objective function of the mathematical model. The "
+             "storage capacity constraint of the model (18) is kept by giving a very high extra cost to any plan "
+             "that exceeds it, so none of the final plans exceeds the capacity. The overall solution framework is "
+             "shown in Figure 5.1."),
         *framework,
         heading("iv) Neighborhood Structure", 4),
         para("A neighbor is obtained from the current plan by one of the seven moves in Table 5.1. If the selected "

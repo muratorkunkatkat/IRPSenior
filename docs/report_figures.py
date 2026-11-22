@@ -37,7 +37,7 @@ def framework():
     ax.axis("off")
     box(ax, 0.3, 5.15, 2.6, 0.95, "Problem data\n(dealers, trucks, demand,\ndistances, costs)", "#666666", "#f2f2f2")
     box(ax, 3.4, 5.15, 3.0, 0.95, "Starting plan\ngreedy plan  |  random plan", "#D55E00", "#fff3e6", bold=True)
-    box(ax, 6.9, 5.15, 3.8, 0.95, "Objective function\ntransportation + holding + backorder\n+ unsold + capacity penalty",
+    box(ax, 6.9, 5.15, 3.8, 0.95, "Objective function of the model\ntransportation + holding\n+ backorder + unsold",
         "#009E73", "#e6f4ee")
     box(ax, 2.6, 2.95, 4.6, 1.2, "Neighborhood (7 moves, weighted selection)\nrebuild, hand over, exchange, add car,\n"
         "remove car, add dealer, remove dealer\na move is rejected if a truck's tours overlap", "#0072B2", "#e8f1fb")
