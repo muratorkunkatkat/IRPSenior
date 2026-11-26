@@ -1,0 +1,22 @@
+Tabu start  total=2,415,660.03  neighbors=70  tabu_size=625
+Tabu  iter 20000  current=1,712,004.25  best=1,708,836.27
+Tabu  iter 40000  current=1,683,194.25  best=1,681,469.65
+Tabu  iter 60000  current=1,647,431.68  best=1,645,081.86
+Tabu  iter 80000  current=1,648,463.74  best=1,642,335.53
+Tabu  iter 100000  current=1,647,443.44  best=1,640,761.07
+Tabu  iter 120000  current=1,649,149.22  best=1,640,761.07
+Tabu  iter 140000  current=1,648,242.99  best=1,640,761.07
+Tabu  iter 160000  current=1,647,905.97  best=1,640,761.07
+Tabu  iter 180000  current=1,650,226.84  best=1,640,501.29
+Tabu  iter 200000  current=1,646,180.50  best=1,639,497.56
+Tabu  iter 220000  current=1,646,828.37  best=1,639,497.56
+Tabu  iter 240000  current=1,645,577.31  best=1,639,497.56
+Tabu  iter 260000  current=1,644,412.27  best=1,639,497.56
+Tabu  iter 280000  current=1,644,535.19  best=1,639,497.56
+Tabu  iter 300000  current=1,649,085.62  best=1,639,497.56
+Tabu  iter 320000  current=1,645,257.17  best=1,639,497.56
+Tabu  iter 340000  current=1,643,222.33  best=1,639,497.56
+Tabu  iter 360000  current=1,645,101.24  best=1,638,990.82
+Tabu  iter 380000  current=1,646,791.18  best=1,637,713.80
+Tabu done  best=1,637,713.80  iter=367957  seconds=30000.1  stop=time limit  forbidden=8.23%  all_tabu=0  worse_steps=181717
+done ts_70_625 best=1,637,713.80 start=2,415,660.03

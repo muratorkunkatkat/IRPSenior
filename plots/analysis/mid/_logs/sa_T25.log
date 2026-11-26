@@ -1,0 +1,17 @@
+SA start  total=2,415,660.03  T0=4,822.21  T_final=72.58  clock cool over 30000s
+SA  iter 2000000  current=799,410.82  best=743,925.18  T=3,421.07
+SA  iter 4000000  current=671,499.95  best=601,467.66  T=2,494.78
+SA  iter 6000000  current=580,611.26  best=538,910.10  T=1,843.27
+SA  iter 8000000  current=506,427.61  best=473,874.09  T=1,364.23
+SA  iter 10000000  current=472,473.31  best=427,391.66  T=1,015.70
+SA  iter 12000000  current=413,678.00  best=390,479.96  T=751.74
+SA  iter 14000000  current=362,859.19  best=348,559.71  T=553.27
+SA  iter 16000000  current=343,651.44  best=312,484.44  T=410.75
+SA  iter 18000000  current=291,948.95  best=277,217.59  T=302.86
+SA  iter 20000000  current=272,847.50  best=261,725.04  T=228.88
+SA  iter 22000000  current=259,045.61  best=255,029.32  T=177.17
+SA  iter 24000000  current=255,567.98  best=252,463.56  T=139.48
+SA  iter 26000000  current=251,778.34  best=247,478.68  T=110.23
+SA  iter 28000000  current=246,717.03  best=246,153.95  T=87.39
+SA done  best=244,496.09  iter=28264269  seconds=30000.0  stop=time limit  T_end=72.58
+done sa_T25 best=244,496.09 start=2,415,660.03

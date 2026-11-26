@@ -22,7 +22,8 @@ from heuristic.search_problem import (
 
 
 def run_tabu_search(data, iterations=1_000_000, neighbors=16, tabu_size=12,
-                    seed=44, trips=None, time_limit_sec=None, log_every=None):
+                    seed=44, trips=None, time_limit_sec=None, log_every=None,
+                    history_every=1):
     rng = random.Random(seed)
     sol = Solution(data, clone_trips(trips) if trips is not None else build_initial_trips(data))
     initial, aux = evaluate(sol)
@@ -115,11 +116,15 @@ def run_tabu_search(data, iterations=1_000_000, neighbors=16, tabu_size=12,
         current = trial
         tabu_until[proposal.key] = iteration + tabu_size
         move_counts[proposal.kind] = move_counts.get(proposal.kind, 0) + 1
+        improved = False
         if trial.total + 1e-6 < best_cost.total:
             best_cost = trial
             best_trips = clone_trips(sol.trips)
             best_iteration = iteration
+            improved = True
 
+        if history_every > 1 and not improved and iteration % history_every:
+            continue
         history.append({
             "iteration": iteration,
             "current": current.total,

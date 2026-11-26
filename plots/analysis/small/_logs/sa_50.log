@@ -1,0 +1,47 @@
+SA start  total=520,368.90  T0=50.00  T_final=0.75  clock cool over 30000s
+SA  iter 2000000  current=323,765.55  best=323,460.00  T=45.57
+SA  iter 4000000  current=322,752.11  best=322,425.76  T=41.34
+SA  iter 6000000  current=322,564.50  best=322,423.29  T=37.14
+SA  iter 8000000  current=322,661.24  best=322,423.29  T=33.24
+SA  iter 10000000  current=322,652.43  best=322,423.29  T=30.03
+SA  iter 12000000  current=322,529.64  best=322,423.29  T=27.24
+SA  iter 14000000  current=322,589.62  best=322,423.29  T=24.74
+SA  iter 16000000  current=322,594.72  best=322,423.29  T=22.38
+SA  iter 18000000  current=322,533.99  best=322,423.29  T=20.21
+SA  iter 20000000  current=322,506.36  best=322,423.29  T=18.34
+SA  iter 22000000  current=322,498.69  best=322,423.29  T=16.69
+SA  iter 24000000  current=322,499.69  best=322,423.29  T=15.19
+SA  iter 26000000  current=322,513.26  best=322,423.29  T=13.83
+SA  iter 28000000  current=322,500.69  best=322,423.29  T=12.59
+SA  iter 30000000  current=322,532.86  best=322,423.29  T=11.47
+SA  iter 32000000  current=322,545.75  best=322,423.29  T=10.44
+SA  iter 34000000  current=322,520.01  best=322,423.29  T=9.51
+SA  iter 36000000  current=322,505.95  best=322,423.29  T=8.66
+SA  iter 38000000  current=322,508.38  best=322,423.29  T=7.89
+SA  iter 40000000  current=322,495.13  best=322,423.29  T=7.19
+SA  iter 42000000  current=322,515.18  best=322,423.29  T=6.55
+SA  iter 44000000  current=322,512.53  best=322,423.29  T=5.97
+SA  iter 46000000  current=322,496.47  best=322,423.29  T=5.44
+SA  iter 48000000  current=322,500.19  best=322,423.29  T=4.96
+SA  iter 50000000  current=322,509.45  best=322,423.29  T=4.52
+SA  iter 52000000  current=322,511.85  best=322,423.29  T=4.13
+SA  iter 54000000  current=322,494.31  best=322,423.29  T=3.77
+SA  iter 56000000  current=322,495.11  best=322,423.29  T=3.44
+SA  iter 58000000  current=322,498.51  best=322,423.29  T=3.13
+SA  iter 60000000  current=322,494.67  best=322,423.29  T=2.86
+SA  iter 62000000  current=322,496.88  best=322,423.29  T=2.61
+SA  iter 64000000  current=322,494.74  best=322,423.29  T=2.38
+SA  iter 66000000  current=322,489.88  best=322,423.29  T=2.18
+SA  iter 68000000  current=322,492.27  best=322,423.29  T=1.99
+SA  iter 70000000  current=322,492.70  best=322,423.29  T=1.82
+SA  iter 72000000  current=322,488.07  best=322,423.29  T=1.66
+SA  iter 74000000  current=322,489.45  best=322,423.29  T=1.52
+SA  iter 76000000  current=322,488.50  best=322,423.29  T=1.38
+SA  iter 78000000  current=322,489.16  best=322,423.29  T=1.27
+SA  iter 80000000  current=322,488.50  best=322,423.29  T=1.16
+SA  iter 82000000  current=322,487.84  best=322,423.29  T=1.06
+SA  iter 84000000  current=322,488.50  best=322,423.29  T=0.97
+SA  iter 86000000  current=322,487.84  best=322,423.29  T=0.88
+SA  iter 88000000  current=322,488.07  best=322,423.29  T=0.81
+SA done  best=322,423.29  iter=5138759  seconds=30000.0  stop=time limit  T_end=0.75
+done sa_50 best=322,423.29 start=520,368.90

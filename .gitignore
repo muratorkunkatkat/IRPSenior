@@ -6,3 +6,5 @@ data/data.json
 *.zip
 docs/speech.docx
 .~lock.*#
+plots/analysis/*/_logs/gurobi*.log
+plots/analysis/*/_logs/nodefiles/
